@@ -1,0 +1,46 @@
+# Gradle
+.gradle/
+build/
+*/build/
+*/*/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE — IntelliJ / Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+local.properties
+
+# Kotlin
+.kotlin/
+*/.kotlin/
+
+# Android
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# macOS
+.DS_Store
+
+# Xcode / iOS
+iosApp/build/
+iosApp/DerivedData/
+iosApp/*.xcworkspace
+iosApp/*.xcodeproj/xcuserdata/
+iosApp/*.xcodeproj/project.xcworkspace/xcuserdata/
+xcuserdata/
+
+# Logs / tmp
+*.log
+hs_err_pid*
+
+# Claude Code workspace
+.claude/
